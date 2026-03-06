@@ -1,0 +1,301 @@
+@import "tailwindcss";
+@import "uniwind";
+
+@theme {
+  /* ─────────────────────────────────────────
+     CORES — MODO ESCURO (padrão)
+  ───────────────────────────────────────── */
+
+  /* Primária — vermelho vibrante */
+  --color-primary: #e8252a;
+  /* botão "Entrar", ícone de raio, links */
+  --color-primary-hover: #c91e23;
+  /* estado hover do botão primário */
+  --color-primary-muted: #9b1c1f;
+  /* variante mais escura / pressed */
+
+  /* Fundos */
+  --color-background: #0a0a0a;
+  /* fundo geral da tela */
+  --color-surface: #1a1a1a;
+  /* superfície de cards e inputs */
+  --color-surface-elevated: #222222;
+  /* inputs com foco / hover */
+  --color-overlay: #000000cc;
+  /* overlay modal, 80% opacidade */
+
+  /* Bordas */
+  --color-border: #2e2e2e;
+  /* bordas dos inputs e cards */
+  --color-border-focus: #e8252a;
+  /* borda em foco (cor primária) */
+
+  /* Texto */
+  --color-foreground: #ffffff;
+  /* título principal "Bem-vindo de volta" */
+  --color-foreground-muted: #9c9c9c;
+  /* subtítulo, placeholders, labels */
+  --color-foreground-dim: #555555;
+  /* texto desabilitado */
+  --color-link: #e8252a;
+  /* "Esqueceu o PIN?", "Cadastre-se" */
+
+  /* Ícones */
+  --color-icon: #6b6b6b;
+  /* ícones dentro dos inputs (cadeado, etc.) */
+  --color-icon-action: #9a9a9a;
+  /* ícone de olho (toggle password) */
+
+  /* Estado / Feedback */
+  --color-success: #22c55e;
+  --color-warning: #f59e0b;
+  --color-error: #e8252a;
+  --color-info: #3b82f6;
+
+  /* ─────────────────────────────────────────
+     CORES — MODO CLARO
+  ───────────────────────────────────────── */
+
+  --color-light-primary: #cc1f24;
+  --color-light-primary-hover: #a81519;
+  --color-light-background: #f4f4f4;
+  --color-light-surface: #ffffff;
+  --color-light-surface-elevated: #efefef;
+  --color-light-border: #dedede;
+  --color-light-border-focus: #cc1f24;
+  --color-light-foreground: #111111;
+  --color-light-foreground-muted: #666666;
+  --color-light-foreground-dim: #aaaaaa;
+  --color-light-link: #cc1f24;
+  --color-light-icon: #aaaaaa;
+  --color-light-card: #ffffff;
+
+  /* ─────────────────────────────────────────
+     TIPOGRAFIA
+  ───────────────────────────────────────── */
+
+  --font-sans: "Inter-Regular";
+  --font-medium: "Inter-Medium";
+  --font-semibold: "Inter-SemiBold";
+  --font-bold: "Inter-Bold";
+  --font-extrabold: "Inter-ExtraBold";
+
+  /* Escalas de tamanho */
+  --text-xs: 0.6875rem;
+  /* 11px — labels pequenos */
+  --text-sm: 0.75rem;
+  /* 12px — texto de apoio, "Não tem uma conta?" */
+  --text-base: 0.875rem;
+  /* 14px — labels de campo, placeholder */
+  --text-md: 1rem;
+  /* 16px — texto body padrão */
+  --text-lg: 1.125rem;
+  /* 18px — botões */
+  --text-xl: 1.375rem;
+  /* 22px — subtítulo */
+  --text-2xl: 1.75rem;
+  /* 28px — título "Bem-vindo de volta" */
+  --text-3xl: 2rem;
+  /* 32px — display / branding */
+
+  /* Line-height */
+  --leading-tight: 1.2;
+  --leading-normal: 1.5;
+  --leading-relaxed: 1.7;
+
+  /* Letter-spacing */
+  --tracking-tight: -0.02em;
+  --tracking-normal: 0em;
+  --tracking-wide: 0.04em;
+  --tracking-wider: 0.08em;
+  /* textos de botão em caps */
+
+  /* ─────────────────────────────────────────
+     ESPAÇAMENTO (escala 4px base)
+  ───────────────────────────────────────── */
+
+  --spacing-1: 0.25rem;
+  /* 4px */
+  --spacing-2: 0.5rem;
+  /* 8px */
+  --spacing-3: 0.75rem;
+  /* 12px */
+  --spacing-4: 1rem;
+  /* 16px */
+  --spacing-5: 1.25rem;
+  /* 20px */
+  --spacing-6: 1.5rem;
+  /* 24px */
+  --spacing-8: 2rem;
+  /* 32px */
+  --spacing-10: 2.5rem;
+  /* 40px */
+  --spacing-12: 3rem;
+  /* 48px */
+  --spacing-16: 4rem;
+  /* 64px */
+
+  /* Padding interno de inputs */
+  --input-padding-x: 1rem;
+  /* 16px */
+  --input-padding-y: 0.875rem;
+  /* 14px */
+
+  /* Padding interno de botões */
+  --btn-padding-x: 1.5rem;
+  /* 24px */
+  --btn-padding-y: 1rem;
+  /* 16px */
+
+  /* Padding do container / tela */
+  --screen-padding-x: 1.5rem;
+  /* 24px — margem lateral da tela mobile */
+  --screen-padding-top: 3.5rem;
+  /* 56px — espaço topo */
+
+  /* ─────────────────────────────────────────
+     BORDAS E RAIOS
+  ───────────────────────────────────────── */
+
+  --radius-sm: 0.375rem;
+  /* 6px — inputs internos menores */
+  --radius-md: 0.625rem;
+  /* 10px — inputs, cards */
+  --radius-lg: 0.875rem;
+  /* 14px — botões principais */
+  --radius-xl: 1rem;
+  /* 16px — card container, modais */
+  --radius-full: 9999px;
+  /* pílula — botão biometria, badges */
+
+  --border-width: 1px;
+  --border-width-thick: 1.5px;
+
+  /* ─────────────────────────────────────────
+     SOMBRAS
+  ───────────────────────────────────────── */
+
+  /* Sombra do botão primário (glow vermelho sutil) */
+  --shadow-primary: 0 4px 20px rgba(232, 37, 42, 0.35);
+
+  /* Sombra de cards elevados */
+  --shadow-card: 0 2px 12px rgba(0, 0, 0, 0.5);
+
+  /* Sombra de inputs em foco */
+  --shadow-focus: 0 0 0 3px rgba(232, 37, 42, 0.25);
+
+  /* Sombra global suave */
+  --shadow-sm: 0 1px 4px rgba(0, 0, 0, 0.4);
+  --shadow-md: 0 4px 16px rgba(0, 0, 0, 0.5);
+  --shadow-lg: 0 8px 32px rgba(0, 0, 0, 0.65);
+
+  /* ─────────────────────────────────────────
+     ÍCONES
+  ───────────────────────────────────────── */
+
+  --icon-size-sm: 1rem;
+  /* 16px */
+  --icon-size-md: 1.25rem;
+  /* 20px */
+  --icon-size-lg: 1.5rem;
+  /* 24px */
+  --icon-size-xl: 2.5rem;
+  /* 40px — ícone de raio no logo */
+
+  /* Container circular do logo */
+  --logo-container-size: 3.75rem;
+  /* 60px */
+  --logo-container-radius: 9999px;
+  --logo-container-bg: #1e0b0c;
+  /* vermelho muito escuro */
+  --logo-container-border: 1px solid #3d1215;
+
+  /* ─────────────────────────────────────────
+     COMPONENTES — INPUTS
+  ───────────────────────────────────────── */
+
+  --input-bg: #1a1a1a;
+  --input-bg-focus: #1f1f1f;
+  --input-border: #2e2e2e;
+  --input-border-focus: #e8252a;
+  --input-text: #ffffff;
+  --input-placeholder: #555555;
+  --input-label-color: #cccccc;
+  --input-label-size: 0.8125rem;
+  /* 13px */
+  --input-height: 3.25rem;
+  /* 52px */
+  --input-radius: var(--radius-md);
+
+  /* ─────────────────────────────────────────
+     COMPONENTES — BOTÕES
+  ───────────────────────────────────────── */
+
+  /* Botão primário (Entrar) */
+  --btn-primary-bg: #e8252a;
+  --btn-primary-bg-hover: #c91e23;
+  --btn-primary-bg-active: #a81519;
+  --btn-primary-text: #ffffff;
+  --btn-primary-radius: var(--radius-lg);
+  --btn-primary-height: 3.25rem;
+  /* 52px */
+  --btn-primary-shadow: var(--shadow-primary);
+  --btn-primary-font: var(--font-bold);
+  --btn-primary-font-size: var(--text-lg);
+
+  /* Botão secundário (Entrar com Biometria) */
+  --btn-secondary-bg: #1a1a1a;
+  --btn-secondary-bg-hover: #222222;
+  --btn-secondary-border: #2e2e2e;
+  --btn-secondary-text: #cccccc;
+  --btn-secondary-radius: var(--radius-lg);
+  --btn-secondary-height: 3.25rem;
+  /* 52px */
+  --btn-secondary-font: var(--font-medium);
+  --btn-secondary-font-size: var(--text-base);
+
+  /* ─────────────────────────────────────────
+     LAYOUT / CONTAINER
+  ───────────────────────────────────────── */
+
+  --container-max-width: 28rem;
+  /* 448px — largura máxima mobile */
+  --container-min-height: 100dvh;
+
+  /* Gap vertical entre seções */
+  --section-gap: 2rem;
+  /* 32px */
+  --form-gap: 1.25rem;
+  /* 20px — gap entre campos do form */
+  --btn-group-gap: 0.75rem;
+  /* 12px — gap entre botões */
+
+  /* ─────────────────────────────────────────
+     TRANSIÇÕES E ANIMAÇÕES
+  ───────────────────────────────────────── */
+
+  --duration-fast: 150ms;
+  --duration-normal: 250ms;
+  --duration-slow: 400ms;
+  --ease-default: cubic-bezier(0.4, 0, 0.2, 1);
+  --ease-bounce: cubic-bezier(0.34, 1.56, 0.64, 1);
+
+  /* Transição padrão de elementos interativos */
+  --transition-default: all var(--duration-normal) var(--ease-default);
+  --transition-color:
+    color var(--duration-fast) var(--ease-default),
+    background-color var(--duration-fast) var(--ease-default),
+    border-color var(--duration-fast) var(--ease-default);
+
+  /* ─────────────────────────────────────────
+     Z-INDEX
+  ───────────────────────────────────────── */
+
+  --z-base: 0;
+  --z-raised: 10;
+  --z-dropdown: 50;
+  --z-sticky: 100;
+  --z-modal: 200;
+  --z-toast: 300;
+  --z-tooltip: 400;
+}
